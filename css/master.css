@@ -1,0 +1,203 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  /* font-family: "Great Vibes", cursive; */
+  user-select: none;
+
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+/*<!--______________________<Header>______________________-->*/
+.letter-spacing {
+  letter-spacing: 3px;
+}
+
+.nav-link:hover {
+  background-color: brown;
+  color: white !important;
+}
+.ul-item {
+  transition: 0.5s;
+}
+.ul-item:hover {
+  background-color: brown !important;
+  padding-left: 2rem !important;
+}
+
+/*<!--______________________<Latest>______________________-->*/
+.seemore {
+  transition: transform 0.5s ease-in-out !important;
+}
+.seemore:hover {
+  transform: scale(1.2);
+}
+/*<!--______________________<HoT Deals>______________________-->*/
+.image {
+  transition: transform 0.5s ease-in-out !important;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  word-wrap: break-word;
+  justify-content: center;
+  align-items: center;
+}
+
+.hotDeal {
+  margin: 1rem !important;
+  position: absolute;
+  color: white;
+  top: 8%;
+  font-weight: bold !important;
+  background-color: rgba(205, 92, 92, 0.9);
+  text-transform: capitalize;
+  font-weight: 600;
+  margin: 4px auto;
+  transform: scale(0);
+  transition: transform 0.5s linear;
+  font-size: 2.25rem;
+  font-weight: 300;
+  padding: 1rem;
+  left: 0;
+  height: 74%;
+}
+
+.image:hover .hotDeal {
+  transform: scale(0.9);
+}
+@media (max-width: 992px) {
+  .hotDeal {
+    font-size: 2rem;
+    padding-top: 2.5rem;
+    width: 90%;
+    text-align: center;
+    padding: 0;
+  }
+}
+
+/*<!--______________________<Footer>______________________-->*/
+
+footer .mya {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+  display: block;
+  cursor: pointer;
+}
+footer .mya:hover {
+  color: brown;
+}
+
+footer .face:hover {
+  color: blue;
+}
+footer .twitter:hover {
+  color: rgb(0, 153, 255);
+}
+footer .what:hover {
+  color: rgb(0, 255, 64);
+}
+footer .youtube:hover {
+  color: red;
+}
+footer .dokan:hover {
+  color: brown;
+}
+
+/*<!--______________________<Main>______________________-->*/
+.overlay::after {
+  content: "";
+  background-color: rgba(0, 0, 0, 0.329);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+/*<!--______________________<Login>______________________-->*/
+
+.forget:hover {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/*<!--______________________<frame work>______________________-->*/
+.blue {
+  background-color: blue !important;
+}
+.green {
+  background-color: green !important;
+}
+.crimson {
+  background-color: crimson !important;
+}
+.cornflowerblue {
+  color: cornflowerblue !important;
+}
+
+@media (max-width: 767px) {
+  .visible-xs {
+    display: block !important;
+  }
+  .hidden-xs {
+    display: none !important;
+  }
+  .responsive-paragraph {
+    text-align: center;
+    font-size: 20px !important;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  /* Small Screen Rules */
+  .container {
+    width: 750px;
+  }
+  .visible-sm {
+    display: block !important;
+  }
+  .hidden-sm {
+    display: none !important;
+  }
+  .home .overlay .info {
+    font-size: 9px;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  /* Medium Screen Rules */
+  .container {
+    width: 970px;
+  }
+  .visible-md {
+    display: block !important;
+  }
+  .hidden-md {
+    display: none !important;
+  }
+}
+
+@media (min-width: 1200px) {
+  /* Large Screen Rules */
+  .container {
+    width: 1170px;
+  }
+  .visible-lg {
+    display: block !important;
+  }
+  .hidden-lg {
+    display: none !important;
+  }
+}
+
+/* Start My Framework */
+
+.container {
+  margin: auto;
+  padding-left: 15px;
+  padding-right: 15px;
+}

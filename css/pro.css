@@ -1,0 +1,20 @@
+.main {
+  height: 80vh;
+  padding-top: 4rem;
+}
+
+.background-image {
+  background-image: url("../imgaes/men/imgi_30_products-background.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.my-pro {
+  transition: 0.5s;
+  padding: 1rem;
+  border-radius: 1rem;
+}
+.my-pro:hover {
+  background-color: #343a40;
+  transform: scale(1.1);
+}

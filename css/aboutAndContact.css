@@ -1,0 +1,24 @@
+.main {
+  height: 80vh;
+  padding-top: 4rem;
+}
+
+.background-image {
+  background-image: url("../imgaes/about/imgi_10_about-us-page-heading.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.about .child {
+  transition: 0.5s;
+  background-color: black;
+  color: white;
+  border-radius: 50%;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+.about .child:hover {
+  color: black;
+  background-color: white;
+}

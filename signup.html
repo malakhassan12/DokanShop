@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SignUp</title>
+    <link href="css/master.css" rel="stylesheet" />
+    <link href="css/all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css.map" />
+    <link rel="stylesheet" href="css/fontawesome.css" />
+    <link rel="stylesheet" href="css/loginandsignup.css" />
+  </head>
+  <body>
+    <!--================ Header ==================-->
+
+    <header class="position-fixed z-3 w-100">
+      <nav class="navbar navbar-expand-lg bg-dark px-sm-5">
+        <div class="container-fluid">
+          <div class="icon d-flex">
+            <img
+              src="imgaes/home/User-Secret--Streamline-Font-Awesome.png"
+              class="img-fluid d-none d-sm-block"
+            />
+            <a class="navbar-brand fs-2 fw-bold text-white" href="#"
+              >Dokan Shop</a
+            >
+          </div>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span
+              class="navbar-toggler-icon fs-2 d-flex align-items-center justify-content-center text-secondary m-0"
+              ><i class="fa-solid fa-list-ul"></i
+            ></span>
+          </button>
+          <div
+            class="collapse navbar-collapse flex-grow-0"
+            id="navbarSupportedContent"
+          >
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0 fw-bold pe-1 pt-1 fs-">
+              <li class="nav-item">
+                <a
+                  class="nav-link active text-danger rounded-3"
+                  aria-current="page"
+                  href="index.html#Main"
+                  >Home</a
+                >
+              </li>
+
+              <li class="nav-item">
+                <a
+                  class="nav-link text-white rounded-3"
+                  href="index.html#Latest"
+                  >Latest products</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white rounded-3" href="index.html#Top "
+                  >Top deals</a
+                >
+              </li>
+
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle text-white rounded-3"
+                  href="#Pages"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Pages
+                </a>
+                <ul class="dropdown-menu bg-dark">
+                  <li>
+                    <a
+                      class="dropdown-item text-white ul-item"
+                      href="about.html"
+                      >About us</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item text-white ul-item" href="men.html"
+                      >Men's</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item text-white ul-item"
+                      href="women.html"
+                      >Women's</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item text-white ul-item" href="kids.html"
+                      >Kids's</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item text-white ul-item"
+                      href="accessories.html"
+                      >Accessorie's</a
+                    >
+                  </li>
+                  <li><hr class="dropdown-divider text-white" /></li>
+                  <li>
+                    <a
+                      class="dropdown-item text-white ul-item"
+                      href="contact.html"
+                      >Contact us</a
+                    >
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!--================ Signin ==================-->
+
+    <div class="signin pt-5">
+      <div
+        class="container d-flex justify-content-center align-items-center h-100 flex-column pt-5"
+      >
+        <section
+          class="p-4 rounded d-flex justify-content-center flex-column gap-3 h-100 col-12 col-lg-6"
+          style="background-color: #eee"
+        >
+          <div class="text-center text-capitalize fw-bold d-grid gap-1">
+            <h1 class="text-danger">Registration Form</h1>
+          </div>
+          <form class="row g-3">
+            <div class="col-md-6">
+              <label for="inputEmail4" class="form-label">First Name</label>
+              <input type="email" class="form-control" id="inputEmail4" />
+            </div>
+            <div class="col-md-6">
+              <label for="inputPassword4" class="form-label">Second Name</label>
+              <input type="password" class="form-control" id="inputPassword4" />
+            </div>
+            <div class="col-md-6">
+              <label for="inputEmail4" class="form-label">BirthDate:</label>
+              <input type="date" class="form-control" id="inputEmail4" />
+            </div>
+            <div class="col-md-6">
+              <label for="">Gender:</label>
+              <div>
+                <div class="form-check form-check-inline">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="inlineRadioOptions"
+                    id="inlineRadio1"
+                    value="option1"
+                  />
+                  <label class="form-check-label" for="inlineRadio1"
+                    >Male</label
+                  >
+                </div>
+                <div class="form-check form-check-inline">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    name="inlineRadioOptions"
+                    id="inlineRadio2"
+                    value="option2"
+                  />
+                  <label class="form-check-label" for="inlineRadio2"
+                    >Female</label
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <label for="inputCity" class="form-label">Email:</label>
+              <input type="email" class="form-control" id="inputCity" />
+            </div>
+            <div class="col-md-6">
+              <label for="inputCity" class="form-label">Mobile Number:</label>
+              <input type="text" class="form-control" id="inputCity" />
+            </div>
+            <div class="col-12">
+              <label for="inputState" class="form-label"
+                >Select your country:</label
+              >
+              <select id="inputState" class="form-select">
+                <option selected></option>
+                <option value="Cairo">Cairo</option>
+                <option value="Alexandria">Alexandria</option>
+                <option value="Giza">Giza</option>
+                <option value="Qalyubia">Qalyubia</option>
+                <option value="Port Said">Port Said</option>
+                <option value="Suez">Suez</option>
+                <option value="Damietta">Damietta</option>
+                <option value="Dakahlia">Dakahlia</option>
+                <option value="Sharqia">Sharqia</option>
+                <option value="Kafr El Sheikh">Kafr El Sheikh</option>
+                <option value="Gharbia">Gharbia</option>
+                <option value="Monufia">Monufia</option>
+                <option value="Beheira">Beheira</option>
+                <option value="Ismailia">Ismailia</option>
+                <option value="Fayoum">Fayoum</option>
+                <option value="Beni Suef">Beni Suef</option>
+                <option value="Minya">Minya</option>
+                <option value="Assiut">Assiut</option>
+                <option value="Sohag">Sohag</option>
+                <option value="Qena">Qena</option>
+                <option value="Luxor">Luxor</option>
+                <option value="Aswan">Aswan</option>
+                <option value="Red Sea">Red Sea</option>
+                <option value="New Valley">New Valley</option>
+                <option value="Matrouh">Matrouh</option>
+                <option value="North Sinai">North Sinai</option>
+                <option value="South Sinai">South Sinai</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="checkbox"
+                  id="gridCheck"
+                />
+                <label class="form-check-label" for="gridCheck">
+                  By signing up, you agree to the Terms of Service and Privacy
+                  Policy, including Cookie Use.
+                </label>
+              </div>
+            </div>
+          </form>
+          <div class="d-grid gap-2">
+            <div>
+              <button type="reset" class="btn btn-danger w-25">Reset</button>
+            </div>
+
+            <div>
+              <button type="submit" class="btn btn-danger w-25">Signup</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!--================ Footer ==================-->
+    <footer class="pt-5 mt-5 bg-dark text-white">
+      <div class="container overflow-hidden text-center">
+        <div class="row gy-5">
+          <div
+            class="col-12 col-md-6 col-lg-3 justify-content-center align-items-center d-flex"
+          >
+            <div class="d-flex w-100 justify-content-around">
+              <img
+                src="imgaes/home/User-Secret--Streamline-Font-Awesome.png"
+                class="w-25"
+              />
+              <h1 class="dokan">Dokan<br />Shop</h1>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="p-3 d-flex flex-column">
+              <h4>Shopping & Categories</h4>
+              <a class="mya">Men's shopping</a>
+              <a class="mya">Women's shopping</a>
+              <a class="mya">Kids's shopping</a>
+              <a class="mya">Accessories</a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="p-3 -flex flex-column">
+              <h4>Useful Links</h4>
+              <a class="mya">Home Page</a>
+              <a class="mya">About Us </a>
+              <a class="mya">Contact </a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="p-3 -flex flex-column">
+              <h4>Help & Information</h4>
+              <a class="mya">Help</a>
+              <a class="mya">FAQ'S</a>
+              <a class="mya">Track Your Shipping</a>
+            </div>
+          </div>
+        </div>
+        <hr />
+        <div class="row gy-5">
+          <div class="col-12">
+            <p>Copyright © 2022 DokanShop Co., Ltd. All Rights Reserved.</p>
+          </div>
+          <div class="col-12 d-flex justify-content-center gap-4 fs-5">
+            <div class="face">
+              <i class="fa-brands fa-facebook-f"></i>
+            </div>
+            <div class="twitter">
+              <i class="fa-brands fa-twitter"></i>
+            </div>
+            <div class="what">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <div class="youtube">
+              <i class="fa-brands fa-youtube"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/all.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js.map"></script>
+  </body>
+</html>

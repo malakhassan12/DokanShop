@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link href="css/master.css" rel="stylesheet" />
+    <link href="css/all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css.map" />
+    <link rel="stylesheet" href="css/fontawesome.css" />
+    <link rel="stylesheet" href="css/loginandsignup.css" />
+  </head>
+  <body>
+    <!--================ Header ==================-->
+
+    <header class="position-fixed z-3 w-100">
+      <nav class="navbar navbar-expand-lg bg-dark px-sm-5">
+        <div class="container-fluid">
+          <div class="icon d-flex">
+            <img
+              src="imgaes/home/User-Secret--Streamline-Font-Awesome.png"
+              class="img-fluid d-none d-sm-block"
+            />
+            <a class="navbar-brand fs-2 fw-bold text-white" href="#"
+              >Dokan Shop</a
+            >
+          </div>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span
+              class="navbar-toggler-icon fs-2 d-flex align-items-center justify-content-center text-secondary m-0"
+              ><i class="fa-solid fa-list-ul"></i
+            ></span>
+          </button>
+          <div
+            class="collapse navbar-collapse flex-grow-0"
+            id="navbarSupportedContent"
+          >
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0 fw-bold pe-1 pt-1 fs-">
+              <li class="nav-item">
+                <a
+                  class="nav-link active text-danger rounded-3"
+                  aria-current="page"
+                  href="index.html#Main"
+                  >Home</a
+                >
+              </li>
+
+              <li class="nav-item">
+                <a
+                  class="nav-link text-white rounded-3"
+                  href="index.html#Latest"
+                  >Latest products</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white rounded-3" href="index.html#Top "
+                  >Top deals</a
+                >
+              </li>
+
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle text-white rounded-3"
+                  href="#Pages"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Pages
+                </a>
+                <ul class="dropdown-menu bg-dark">
+                  <li>
+                    <a
+                      class="dropdown-item text-white ul-item"
+                      href="about.html"
+                      >About us</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item text-white ul-item" href="men.html"
+                      >Men's</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item text-white ul-item"
+                      href="women.html"
+                      >Women's</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item text-white ul-item" href="kids.html"
+                      >Kids's</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item text-white ul-item"
+                      href="accessories.html"
+                      >Accessorie's</a
+                    >
+                  </li>
+                  <li><hr class="dropdown-divider text-white" /></li>
+                  <li>
+                    <a
+                      class="dropdown-item text-white ul-item"
+                      href="contact.html"
+                      >Contact us</a
+                    >
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!--================ Signin ==================-->
+
+    <div class="signin pt-5">
+      <div
+        class="container d-flex justify-content-center align-items-center h-100 flex-column pt-5"
+      >
+        <section
+          class="p-4 rounded d-flex justify-content-center flex-column gap-3 h-100"
+          style="background-color: #eee"
+        >
+          <div class="text-center text-capitalize fw-bold d-grid gap-2">
+            <h1 class="fs-4 text-black">Sign in</h1>
+            <div class="d-flex justify-content-center gap-1">
+              <button type="button" class="btn blue fw-bold text-white">
+                Sign in with Facebook
+              </button>
+
+              <button type="button" class="btn crimson fw-bold text-white">
+                Sign in with Google+
+              </button>
+            </div>
+            <p>OR</p>
+          </div>
+          <form class="d-flex flex-column justify-content-center">
+            <div class="row mb-3">
+              <div class="col-sm-10 w-100">
+                <input
+                  type="email"
+                  class="form-control w-100"
+                  id="inputEmail3"
+                  placeholder="User Name"
+                />
+              </div>
+            </div>
+            <div class="row mb-3">
+              <div class="col-sm-10 w-100">
+                <input
+                  type="password"
+                  class="form-control w-100"
+                  id="inputPassword3"
+                  placeholder="Password"
+                />
+              </div>
+            </div>
+
+            <div class="row mb-3 w-100">
+              <div class="col-sm-10 w-100">
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    id="gridCheck1"
+                  />
+                  <label class="form-check-label" for="gridCheck1">
+                    Remember me
+                  </label>
+                </div>
+              </div>
+            </div>
+            <button type="submit" class="btn green w-100 text-white fw-bold">
+              Sign in
+            </button>
+          </form>
+          <div class="d-flex flex-column">
+            <p class="forget cornflowerblue">Forget password?</p>
+            <hr />
+            <a
+              type="button"
+              class="btn blue text-white fw-bold"
+              href="signup.html"
+            >
+              Sign up new account
+            </a>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!--================ Footer ==================-->
+    <footer class="pt-5 mt-5 bg-dark text-white">
+      <div class="container overflow-hidden text-center">
+        <div class="row gy-5">
+          <div
+            class="col-12 col-md-6 col-lg-3 justify-content-center align-items-center d-flex"
+          >
+            <div class="d-flex w-100 justify-content-around">
+              <img
+                src="imgaes/home/User-Secret--Streamline-Font-Awesome.png"
+                class="w-25"
+              />
+              <h1 class="dokan">Dokan<br />Shop</h1>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="p-3 d-flex flex-column">
+              <h4>Shopping & Categories</h4>
+              <a class="mya">Men's shopping</a>
+              <a class="mya">Women's shopping</a>
+              <a class="mya">Kids's shopping</a>
+              <a class="mya">Accessories</a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="p-3 -flex flex-column">
+              <h4>Useful Links</h4>
+              <a class="mya">Home Page</a>
+              <a class="mya">About Us </a>
+              <a class="mya">Contact </a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="p-3 -flex flex-column">
+              <h4>Help & Information</h4>
+              <a class="mya">Help</a>
+              <a class="mya">FAQ'S</a>
+              <a class="mya">Track Your Shipping</a>
+            </div>
+          </div>
+        </div>
+        <hr />
+        <div class="row gy-5">
+          <div class="col-12">
+            <p>Copyright © 2022 DokanShop Co., Ltd. All Rights Reserved.</p>
+          </div>
+          <div class="col-12 d-flex justify-content-center gap-4 fs-5">
+            <div class="face">
+              <i class="fa-brands fa-facebook-f"></i>
+            </div>
+            <div class="twitter">
+              <i class="fa-brands fa-twitter"></i>
+            </div>
+            <div class="what">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <div class="youtube">
+              <i class="fa-brands fa-youtube"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/all.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js.map"></script>
+  </body>
+</html>
